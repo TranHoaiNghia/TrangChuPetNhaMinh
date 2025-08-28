@@ -1,0 +1,27 @@
+/* Base styles */
+* {
+  margin: 0; 
+  padding: 0; 
+  box-sizing: border-box;
+  font-family: var(--font-family-base);
+}
+
+body {
+  line-height: 1.6;
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3 {
+  margin-bottom: 15px;
+}
+
+section {
+  padding: var(--spacing-lg) var(--spacing-base);
+}
+
+.container {
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+}
